@@ -71,6 +71,12 @@ projects:
   description: A web-based, real-time, and collaborative spatial computing tool. Think Figma but for XR.
   image: /images/showcase/strata.jpg
 
+- name: Allegory
+  author: Pasilobus
+  url: https://allegoryxr.com
+  description: Design 3D worlds in the browser with a visual editor and an AI agent, then share one link that opens on headsets, phones and laptops.
+  image: /images/showcase/allegory.jpg
+
 users:
 - company: CERN
   url: http://cms-aframe.web.cern.ch/
